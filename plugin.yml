@@ -1,0 +1,14 @@
+name: LegendWeapons
+version: 1.0.0
+main: id.westoria.legend.LegendWeapons
+api-version: '1.21'
+description: Senjata legendaris dengan skill
+commands:
+  legend:
+    description: Perintah senjata legendaris
+    usage: /legend <give|list>
+    aliases: [lw]
+permissions:
+  legend.admin:
+    description: Memberi senjata legendaris
+    default: op

@@ -1,0 +1,23 @@
+# Angka senjata Pedang Badai (storm_blade). Cooldown dalam detik.
+weapons:
+  storm_blade:
+    basic:
+      extra-damage: 3.0      # damage tambahan tiap pukulan
+      lightning-chance: 0.25 # peluang petir merambat (0.25 = 25%)
+      chain-damage: 4.0      # damage ke musuh sekitar saat petir merambat
+      chain-radius: 4.0
+      slow-seconds: 2
+    skill1:                  # Shift + Klik Kanan: Lightning Dash
+      cooldown: 8
+      damage: 6.0
+      distance: 8.0
+      power: 2.0
+    skill2:                  # Shift + Klik Kiri: Thunder Strike
+      cooldown: 12
+      damage: 10.0
+      range: 25
+      radius: 3.5
+    skill3:                  # Shift + F: Tempest Pulse
+      cooldown: 25
+      damage: 7.0
+      radius: 7.0
